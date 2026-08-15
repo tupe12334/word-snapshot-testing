@@ -73,3 +73,7 @@ automation/
 ├── downloads/          # Downloaded files will be saved here
 └── README.md
 ```
+
+## Related Projects
+
+- [moadim](https://moadim.io/) — loop engineering: build, schedule & run agent loops. Another project by the same author.
